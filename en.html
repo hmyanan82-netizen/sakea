@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Euro Gulf Vehicle Inspection & Registration</title>
+<meta name="description" content="Euro Gulf Vehicle Inspection & Registration LLC - Professional vehicle inspection and registration services in Dubai">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#0a1628;
+  --accent:#c8a455;
+  --accent-light:#e8d5a0;
+  --white:#ffffff;
+  --gray-50:#f8f9fa;
+  --gray-100:#e9ecef;
+  --gray-600:#6c757d;
+  --gray-800:#343a40;
+  --radius:12px;
+  --shadow:0 4px 24px rgba(0,0,0,.08);
+  --shadow-lg:0 8px 40px rgba(0,0,0,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;color:var(--gray-800);background:var(--white);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+
+.nav{position:fixed;top:0;right:0;left:0;z-index:100;padding:16px 0;transition:background .3s,box-shadow .3s}
+.nav.scrolled{background:rgba(10,22,40,.97);box-shadow:var(--shadow)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;color:var(--white);font-weight:700;font-size:1.1rem}
+.logo-icon{width:44px;height:44px;background:var(--accent);border-radius:10px;display:flex;align-items:center;justify-content:center}
+.logo-icon svg{width:26px;height:26px;fill:var(--primary)}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{color:rgba(255,255,255,.85);font-size:.95rem;font-weight:600;transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
+.lang-btn{background:var(--accent);color:var(--primary);padding:8px 20px;border-radius:8px;font-weight:700;font-size:.9rem;transition:background .2s}
+.lang-btn:hover{background:var(--accent-light)}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer}
+.menu-toggle span{display:block;width:26px;height:3px;background:var(--white);margin:5px 0;border-radius:2px;transition:.3s}
+
+.hero{min-height:100vh;background:linear-gradient(135deg,var(--primary) 0%,#162a4a 50%,#1a3358 100%);display:flex;align-items:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;left:-30%;width:80%;height:200%;background:radial-gradient(circle,rgba(200,164,85,.08) 0%,transparent 60%);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:120px;background:linear-gradient(to top,var(--white),transparent);pointer-events:none}
+.hero-inner{max-width:1200px;margin:0 auto;padding:140px 24px 100px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(200,164,85,.15);border:1px solid rgba(200,164,85,.3);color:var(--accent);padding:8px 20px;border-radius:50px;font-size:.85rem;font-weight:600;margin-bottom:20px}
+.hero-badge .dot{width:8px;height:8px;background:var(--accent);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.hero h1{color:var(--white);font-size:3rem;font-weight:900;line-height:1.3;margin-bottom:20px}
+.hero h1 span{color:var(--accent)}
+.hero p{color:rgba(255,255,255,.7);font-size:1.15rem;line-height:1.8;margin-bottom:36px;max-width:520px}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;border-radius:10px;font-weight:700;font-size:1rem;font-family:inherit;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:var(--primary);box-shadow:0 4px 20px rgba(200,164,85,.3)}
+.btn-primary:hover{box-shadow:0 8px 30px rgba(200,164,85,.4)}
+.btn-outline{background:transparent;color:var(--white);border:2px solid rgba(255,255,255,.25)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+.hero-visual{display:flex;justify-content:center;align-items:center}
+.hero-card{background:rgba(255,255,255,.06);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:40px;width:100%;max-width:420px}
+.hero-card-title{color:var(--accent);font-size:.9rem;font-weight:700;margin-bottom:24px;text-transform:uppercase;letter-spacing:2px}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.stat{text-align:center;padding:20px;background:rgba(255,255,255,.05);border-radius:12px;border:1px solid rgba(255,255,255,.06)}
+.stat-num{color:var(--white);font-size:2.2rem;font-weight:900}
+.stat-label{color:rgba(255,255,255,.6);font-size:.82rem;margin-top:4px}
+
+section{padding:100px 0}
+.section-inner{max-width:1200px;margin:0 auto;padding:0 24px}
+.section-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(200,164,85,.1);color:var(--accent);padding:6px 18px;border-radius:50px;font-size:.82rem;font-weight:700;margin-bottom:16px}
+.section-title{font-size:2.2rem;font-weight:900;color:var(--primary);margin-bottom:16px}
+.section-desc{color:var(--gray-600);font-size:1.05rem;line-height:1.8;max-width:600px;margin-bottom:48px}
+
+.services{background:var(--gray-50)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.service-card{background:var(--white);border-radius:var(--radius);padding:36px 28px;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;border:1px solid transparent;position:relative;overflow:hidden}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--accent)}
+.service-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:0;background:var(--accent);transition:height .3s}
+.service-card:hover::before{height:100%}
+.service-icon{width:60px;height:60px;background:linear-gradient(135deg,var(--primary),#1a3358);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.service-icon svg{width:28px;height:28px;fill:var(--accent)}
+.service-card h3{font-size:1.15rem;font-weight:700;color:var(--primary);margin-bottom:10px}
+.service-card p{color:var(--gray-600);font-size:.92rem;line-height:1.7}
+
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.why-list{display:flex;flex-direction:column;gap:20px}
+.why-item{display:flex;gap:16px;align-items:flex-start;padding:20px;border-radius:var(--radius);transition:background .2s}
+.why-item:hover{background:var(--gray-50)}
+.why-num{min-width:44px;height:44px;background:var(--accent);color:var(--primary);border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.1rem}
+.why-item h4{font-size:1.05rem;font-weight:700;color:var(--primary);margin-bottom:4px}
+.why-item p{color:var(--gray-600);font-size:.9rem;line-height:1.6}
+.why-image{background:linear-gradient(135deg,var(--primary),#1a3358);border-radius:20px;padding:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:400px;text-align:center}
+.why-image svg{width:120px;height:120px;fill:var(--accent);margin-bottom:24px;opacity:.8}
+.why-image h3{color:var(--white);font-size:1.6rem;font-weight:700;margin-bottom:8px}
+.why-image p{color:rgba(255,255,255,.6);font-size:.95rem}
+
+.cta{background:linear-gradient(135deg,var(--primary),#1a3358);text-align:center;position:relative;overflow:hidden}
+.cta::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(200,164,85,.1),transparent 70%);pointer-events:none}
+.cta .section-inner{position:relative;z-index:1}
+.cta h2{color:var(--white);font-size:2.4rem;font-weight:900;margin-bottom:16px}
+.cta p{color:rgba(255,255,255,.7);font-size:1.1rem;margin-bottom:36px;max-width:500px;margin-left:auto;margin-right:auto}
+.cta .btn-primary{font-size:1.1rem;padding:16px 40px}
+
+.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.location-info{display:flex;flex-direction:column;gap:20px}
+.location-item{display:flex;gap:16px;align-items:center}
+.location-item-icon{min-width:48px;height:48px;background:rgba(200,164,85,.1);border-radius:12px;display:flex;align-items:center;justify-content:center}
+.location-item-icon svg{width:22px;height:22px;fill:var(--accent)}
+.location-item h4{font-size:.95rem;font-weight:700;color:var(--primary)}
+.location-item p{color:var(--gray-600);font-size:.9rem}
+.map-placeholder{background:var(--gray-100);border-radius:var(--radius);height:360px;overflow:hidden}
+.map-placeholder iframe{width:100%;height:100%;border:0;border-radius:var(--radius)}
+
+.footer{background:var(--primary);color:rgba(255,255,255,.7);padding:60px 0 0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.08)}
+.footer-brand .logo{margin-bottom:16px}
+.footer-brand p{font-size:.9rem;line-height:1.7;max-width:300px}
+.footer h4{color:var(--white);font-size:1rem;font-weight:700;margin-bottom:16px}
+.footer ul{list-style:none}
+.footer ul li{margin-bottom:10px}
+.footer ul a{color:rgba(255,255,255,.6);font-size:.9rem;transition:color .2s}
+.footer ul a:hover{color:var(--accent)}
+.footer-contact-item{display:flex;gap:10px;align-items:center;margin-bottom:12px;font-size:.9rem}
+.footer-contact-item svg{width:18px;height:18px;fill:var(--accent);flex-shrink:0}
+.footer-bottom{padding:20px 0;display:flex;justify-content:space-between;align-items:center;font-size:.82rem}
+.footer-bottom a{color:var(--accent)}
+.footer-license{display:flex;gap:20px;font-size:.8rem;color:rgba(255,255,255,.4)}
+
+.whatsapp-float{position:fixed;bottom:24px;right:24px;z-index:99;width:60px;height:60px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s}
+.whatsapp-float:hover{transform:scale(1.1)}
+.whatsapp-float svg{width:32px;height:32px;fill:var(--white)}
+
+@media(max-width:968px){
+  .hero-inner{grid-template-columns:1fr;text-align:center;padding-top:120px}
+  .hero p{margin-left:auto;margin-right:auto}
+  .hero-btns{justify-content:center}
+  .hero-visual{order:-1}
+  .hero-card{max-width:360px}
+  .hero h1{font-size:2.2rem}
+  .services-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .why-image{order:-1;min-height:300px}
+  .location-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .nav-links{display:none;position:absolute;top:100%;right:0;left:0;background:rgba(10,22,40,.98);flex-direction:column;padding:20px;gap:16px}
+  .nav-links.open{display:flex}
+  .menu-toggle{display:block}
+  .hero h1{font-size:1.8rem}
+  .hero-card{padding:24px}
+  .stat-num{font-size:1.6rem}
+  .section-title{font-size:1.6rem}
+  .cta h2{font-size:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:12px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+      </div>
+      Euro Gulf
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+      <a href="index.html" class="lang-btn">العربية</a>
+    </div>
+    <button class="menu-toggle" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge"><span class="dot"></span> Licensed by Dubai Economy & Tourism</div>
+      <h1>Professional <span>Vehicle Inspection</span> & Registration Services</h1>
+      <p>Euro Gulf Vehicle Inspection & Registration LLC — your trusted partner in Dubai for comprehensive technical inspections and efficient vehicle registration services.</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/971506447911" class="btn btn-primary">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.212L4 20l1.212-3.757A8 8 0 1112 20z"/></svg>
+          Chat on WhatsApp
+        </a>
+        <a href="tel:+971506447911" class="btn btn-outline">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Call Us
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-title">Our Numbers</div>
+        <div class="stat-grid">
+          <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Years Experience</div></div>
+          <div class="stat"><div class="stat-num">50K+</div><div class="stat-label">Vehicles Inspected</div></div>
+          <div class="stat"><div class="stat-num">99%</div><div class="stat-label">Client Satisfaction</div></div>
+          <div class="stat"><div class="stat-num">24/7</div><div class="stat-label">Customer Support</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-inner">
+    <div class="section-badge">★ Our Services</div>
+    <h2 class="section-title">Complete Vehicle Solutions</h2>
+    <p class="section-desc">We offer a comprehensive range of technical inspection and registration services with state-of-the-art equipment and expert technicians.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+        </div>
+        <h3>Vehicle Technical Inspection</h3>
+        <p>Comprehensive technical inspection for all vehicle types, following the latest standards approved by the Roads & Transport Authority.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+        </div>
+        <h3>Vehicle Registration</h3>
+        <p>New and used vehicle registration services, including renewal, with a quick and hassle-free process.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        </div>
+        <h3>Ownership Renewal</h3>
+        <p>Renew vehicle ownership for all types with complete handling of required government procedures on your behalf.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
+        </div>
+        <h3>Ownership Transfer</h3>
+        <p>Vehicle ownership transfer between parties with proper documentation and verification of all required paperwork.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+        </div>
+        <h3>Insurance Inspection</h3>
+        <p>Vehicle inspection for insurance and valuation purposes with certified and documented technical reports.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M17 1H7c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-2-2-2zm0 18H7V5h10v14zm-4.2-5.78v1.75l3.2-2.99L12.8 9v1.7c-3.11.43-4.35 2.56-4.8 4.7 1.11-1.55 2.69-2.18 4.8-2.18z"/></svg>
+        </div>
+        <h3>Export Inspection</h3>
+        <p>Inspection of vehicles prepared for export with issuance of required certificates for customs and shipping.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="section-inner">
+    <div class="section-badge">✦ Why Us</div>
+    <h2 class="section-title">What Sets Euro Gulf Apart</h2>
+    <p class="section-desc">We are committed to delivering the highest levels of quality and professionalism in all our services.</p>
+    <div class="why-grid">
+      <div class="why-list">
+        <div class="why-item">
+          <div class="why-num">1</div>
+          <div>
+            <h4>Licensed & Certified</h4>
+            <p>Officially licensed by Dubai Economy & Tourism under license number 1593236.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">2</div>
+          <div>
+            <h4>Latest Equipment</h4>
+            <p>We use the latest advanced technical inspection equipment to ensure accurate results.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">3</div>
+          <div>
+            <h4>Expert Team</h4>
+            <p>A team of certified technicians with extensive experience in vehicle inspection.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">4</div>
+          <div>
+            <h4>Fast Turnaround</h4>
+            <p>We ensure the fastest possible completion without compromising on quality.</p>
+          </div>
+        </div>
+      </div>
+      <div class="why-image">
+        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+        <h3>Certified Quality</h3>
+        <p>Committed to Dubai's highest standards</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="section-inner">
+    <h2>Ready to Inspect or Register Your Vehicle?</h2>
+    <p>Contact us now for fast and professional service.</p>
+    <a href="https://wa.me/971506447911" class="btn btn-primary">
+      <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.212L4 20l1.212-3.757A8 8 0 1112 20z"/></svg>
+      Book Your Appointment
+    </a>
+  </div>
+</section>
+
+<section id="location" style="background:var(--gray-50)">
+  <div class="section-inner">
+    <div class="section-badge">📍 Location</div>
+    <h2 class="section-title">Visit Us</h2>
+    <p class="section-desc">We welcome you at our facility in Al Quoz 3, Dubai.</p>
+    <div class="location-grid">
+      <div class="location-info">
+        <div class="location-item">
+          <div class="location-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div>
+            <h4>Address</h4>
+            <p>Warehouse 1, Al Quoz 3, Bur Dubai, Dubai, UAE</p>
+          </div>
+        </div>
+        <div class="location-item">
+          <div class="location-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          </div>
+          <div>
+            <h4>Phone</h4>
+            <p>+971 50 644 7911</p>
+          </div>
+        </div>
+        <div class="location-item">
+          <div class="location-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <div>
+            <h4>Email</h4>
+            <p>Magdi@eurogulf.ae</p>
+          </div>
+        </div>
+        <div class="location-item">
+          <div class="location-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+          </div>
+          <div>
+            <h4>Working Hours</h4>
+            <p>Saturday - Thursday: 8:00 AM - 6:00 PM</p>
+          </div>
+        </div>
+      </div>
+      <div class="map-placeholder">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.5!2d55.24!3d25.17!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDEwJzEyLjAiTiA1NcKwMTQnMjQuMCJF!5e0!3m2!1sen!2sae!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="contact">
+  <div class="section-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+          </div>
+          Euro Gulf
+        </div>
+        <p>Euro Gulf Vehicle Inspection & Registration LLC — your trusted partner for technical inspection and vehicle registration services in Dubai for over 15 years.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Vehicle Technical Inspection</a></li>
+          <li><a href="#services">Vehicle Registration</a></li>
+          <li><a href="#services">Ownership Renewal</a></li>
+          <li><a href="#services">Ownership Transfer</a></li>
+          <li><a href="#services">Insurance Inspection</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+          <span>Al Quoz 3, Bur Dubai, Dubai, UAE</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <span>+971 50 644 7911</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span>Magdi@eurogulf.ae</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6z"/></svg>
+          <span>License No: 1593236</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 Euro Gulf Vehicle Inspection & Registration LLC — All Rights Reserved</span>
+      <div class="footer-license">
+        <span>Trade License: 1593236</span>
+        <span>Dubai Economy & Tourism</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/971506447911" class="whatsapp-float" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.212L4 20l1.212-3.757A8 8 0 1112 20z"/></svg>
+</a>
+
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>60)});
+document.getElementById('menuBtn').addEventListener('click',()=>{document.getElementById('navLinks').classList.toggle('open')});
+document.querySelectorAll('.nav-links a:not(.lang-btn)').forEach(a=>{a.addEventListener('click',()=>{document.getElementById('navLinks').classList.remove('open')})});
+</script>
+</body>
+</html>
