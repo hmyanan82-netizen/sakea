@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إخلاء المسؤولية — يورو جلف</title>
+<meta name="description" content="إخلاء المسؤولية لموقع يورو جلف لفحص وتسجيل المركبات udea.online">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#0a1628;--accent:#c8a455;--accent-light:#e8d5a0;--white:#ffffff;--gray-50:#f8f9fa;--gray-100:#e9ecef;--gray-600:#6c757d;--gray-800:#343a40;--radius:12px;--shadow:0 4px 24px rgba(0,0,0,.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Cairo',sans-serif;color:var(--gray-800);background:var(--white);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+
+.nav{position:fixed;top:0;right:0;left:0;z-index:100;padding:16px 0;background:rgba(10,22,40,.97);box-shadow:var(--shadow)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;color:var(--white);font-weight:700;font-size:1.1rem}
+.logo-icon{width:44px;height:44px;background:var(--accent);border-radius:10px;display:flex;align-items:center;justify-content:center}
+.logo-icon svg{width:26px;height:26px;fill:var(--primary)}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{color:rgba(255,255,255,.85);font-size:.95rem;font-weight:600;transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
+.lang-btn{background:var(--accent);color:var(--primary);padding:8px 20px;border-radius:8px;font-weight:700;font-size:.9rem;transition:background .2s}
+.lang-btn:hover{background:var(--accent-light)}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer}
+.menu-toggle span{display:block;width:26px;height:3px;background:var(--white);margin:5px 0;border-radius:2px}
+
+.legal-page{max-width:800px;margin:0 auto;padding:120px 24px 80px}
+.legal-page h1{font-size:2rem;font-weight:900;color:var(--primary);margin-bottom:8px}
+.legal-page .last-updated{color:var(--gray-600);font-size:.9rem;margin-bottom:40px}
+.legal-page h2{font-size:1.3rem;font-weight:700;color:var(--primary);margin-top:36px;margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid var(--accent)}
+.legal-page p{font-size:1rem;line-height:2;color:var(--gray-800);margin-bottom:16px}
+.legal-page ul{padding-right:24px;margin-bottom:16px}
+.legal-page ul li{font-size:1rem;line-height:2;color:var(--gray-800);margin-bottom:6px}
+.legal-page a{color:var(--accent);font-weight:600}
+.legal-page a:hover{text-decoration:underline}
+
+.footer{background:var(--primary);color:rgba(255,255,255,.7);padding:40px 0}
+.footer-inner{max-width:1200px;margin:0 auto;padding:0 24px;text-align:center}
+.footer-inner p{font-size:.85rem;line-height:1.8;margin-bottom:8px}
+.footer-inner a{color:var(--accent)}
+.footer-links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:16px}
+.footer-links a{color:rgba(255,255,255,.6);font-size:.85rem;transition:color .2s}
+.footer-links a:hover{color:var(--accent)}
+.footer-copy{font-size:.8rem;color:rgba(255,255,255,.4)}
+
+@media(max-width:640px){
+  .nav-links{display:none;position:absolute;top:100%;right:0;left:0;background:rgba(10,22,40,.98);flex-direction:column;padding:20px;gap:16px}
+  .nav-links.open{display:flex}
+  .menu-toggle{display:block}
+  .legal-page h1{font-size:1.5rem}
+  .legal-page h2{font-size:1.1rem}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+      </div>
+      يورو جلف
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#services">خدماتنا</a>
+      <a href="index.html#contact">تواصل معنا</a>
+      <a href="disclaimer-en.html" class="lang-btn">English</a>
+    </div>
+    <button class="menu-toggle" id="menuBtn" aria-label="القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main class="legal-page">
+  <h1>إخلاء المسؤولية</h1>
+  <p class="last-updated">آخر تحديث: نوفمبر 2026</p>
+
+  <p>يرجى قراءة إخلاء المسؤولية هذا بعناية قبل استخدام موقع <a href="https://udea.online">udea.online</a> ("الموقع") التابع لشركة يورو جلف لفحص وتسجيل المركبات ش.ذ.م.م ("الشركة"). باستخدامكم للموقع، فإنكم توافقون على الشروط الواردة أدناه.</p>
+
+  <h2>1. إخلاء المسؤولية العام</h2>
+  <p>يُقدَّم هذا الموقع ومحتوياته "كما هي" و"حسب التوفر" دون أي ضمانات صريحة أو ضمنية من أي نوع، بما في ذلك على سبيل المثال لا الحصر ضمانات الصلاحية لغرض معين أو عدم الانتهاك أو الخلو من الأخطاء. لا تضمن الشركة أن الموقع سيعمل دون انقطاع أو خلل أو أن الخادم خالٍ من الفيروسات أو المكونات الضارة.</p>
+
+  <h2>2. دقة المعلومات</h2>
+  <p>تبذل الشركة جهوداً معقولة لضمان دقة وحداثة المعلومات المعروضة على الموقع، لكنها لا تقدم أي ضمان أو تعهد بشأن اكتمالها أو دقتها أو ملاءمتها أو توفرها. أي اعتماد على هذه المعلومات يكون على مسؤوليتكم الخاصة.</p>
+  <p>تشمل المعلومات التي قد تتغير دون إشعار مسبق:</p>
+  <ul>
+    <li>أسعار الخدمات ورسوم الفحص والتسجيل.</li>
+    <li>ساعات العمل ومواعيد الاستقبال.</li>
+    <li>المتطلبات والمستندات اللازمة لكل خدمة.</li>
+    <li>اللوائح والأنظمة الحكومية المتعلقة بالمركبات.</li>
+  </ul>
+  <p>للحصول على أحدث المعلومات وأدقها، ننصحكم بالتواصل معنا مباشرة أو الرجوع إلى المصادر الرسمية المعنية.</p>
+
+  <h2>3. الخدمات المهنية</h2>
+  <p>لا يُشكّل المحتوى المعروض على الموقع استشارة مهنية أو قانونية أو فنية. المعلومات المقدمة هي لأغراض إعلامية عامة فقط ولا تُغني عن الاستشارة المتخصصة. يجب عليكم دائماً طلب المشورة المهنية المناسبة قبل اتخاذ أي قرارات بناءً على المعلومات الواردة في الموقع.</p>
+
+  <h2>4. الروابط الخارجية</h2>
+  <p>قد يحتوي الموقع على روابط لمواقع إلكترونية خارجية لا تخضع لسيطرة الشركة. إدراج هذه الروابط لا يعني مصادقتنا أو تأييدنا لمحتواها أو سياساتها. الشركة:</p>
+  <ul>
+    <li>لا تتحمل أي مسؤولية عن محتوى المواقع الخارجية أو دقة معلوماتها.</li>
+    <li>لا تتحمل مسؤولية أي خسارة أو ضرر ناتج عن استخدام تلك المواقع.</li>
+    <li>لا تضمن توفر تلك المواقع أو خلوها من المخاطر الأمنية.</li>
+    <li>تنصحكم بمراجعة شروط الاستخدام وسياسات الخصوصية لأي موقع خارجي قبل استخدامه.</li>
+  </ul>
+
+  <h2>5. تحديد المسؤولية</h2>
+  <p>إلى أقصى حد يسمح به القانون المعمول به في دولة الإمارات العربية المتحدة، لا تتحمل الشركة ومديروها وموظفوها ووكلاؤها أي مسؤولية عن:</p>
+  <ul>
+    <li>أي خسائر أو أضرار مباشرة أو غير مباشرة أو عرضية أو تبعية أو خاصة ناتجة عن استخدام الموقع أو عدم القدرة على استخدامه.</li>
+    <li>أي أخطاء أو سهو أو عدم دقة في محتوى الموقع.</li>
+    <li>أي وصول غير مصرح به إلى خوادمنا أو البيانات الشخصية المخزنة عليها.</li>
+    <li>أي فيروسات أو برمجيات خبيثة قد تنتقل عبر الموقع أو من خلاله.</li>
+    <li>أي تأخير أو إخفاق في الأداء ناتج عن أسباب خارجة عن إرادة الشركة.</li>
+  </ul>
+
+  <h2>6. القوة القاهرة</h2>
+  <p>لا تتحمل الشركة المسؤولية عن أي تأخير أو فشل في تنفيذ التزاماتها الناتج عن ظروف خارجة عن إرادتها المعقولة، بما في ذلك على سبيل المثال لا الحصر: الكوارث الطبيعية، الأوبئة، الحروب، الإضرابات، الأعطال التقنية الواسعة، القرارات الحكومية، أو أي ظروف استثنائية أخرى.</p>
+
+  <h2>7. ملكية النطاق</h2>
+  <p>النطاق الإلكتروني <strong>udea.online</strong> هو ملك حصري لشركة يورو جلف لفحص وتسجيل المركبات ش.ذ.م.م، ومسجل باسمها بالكامل. أي استخدام غير مصرح به لهذا النطاق أو محاولة انتحال هوية الشركة من خلاله يُعرّض المخالف للمساءلة القانونية.</p>
+
+  <h2>8. حقوق الملكية الفكرية</h2>
+  <p>جميع محتويات الموقع محمية بموجب قوانين حقوق الطبع والنشر والملكية الفكرية في دولة الإمارات العربية المتحدة. يُحظر نسخ أو تعديل أو توزيع أو عرض أو نقل أو بيع أي محتوى من الموقع دون إذن كتابي صريح من الشركة.</p>
+
+  <h2>9. التعديلات</h2>
+  <p>تحتفظ الشركة بالحق في تعديل إخلاء المسؤولية هذا في أي وقت دون إشعار مسبق. يُنشر التعديل على هذه الصفحة ويصبح سارياً فوراً. استمراركم في استخدام الموقع بعد نشر التعديلات يُعتبر موافقة على الشروط المعدّلة.</p>
+
+  <h2>10. القانون الحاكم</h2>
+  <p>يخضع إخلاء المسؤولية هذا لقوانين دولة الإمارات العربية المتحدة وإمارة دبي ويُفسَّر وفقاً لها. أي نزاع ينشأ عن هذا الإخلاء أو يتعلق به يخضع للاختصاص الحصري لمحاكم دبي.</p>
+
+  <h2>11. التواصل معنا</h2>
+  <p>لأي استفسارات بشأن إخلاء المسؤولية هذا:</p>
+  <ul>
+    <li><strong>الشركة:</strong> يورو جلف لفحص وتسجيل المركبات ش.ذ.م.م</li>
+    <li><strong>رقم الرخصة التجارية:</strong> 1593236 — دائرة الاقتصاد والسياحة، دبي</li>
+    <li><strong>العنوان:</strong> القوز الثالثة، بردبي، دبي، الإمارات العربية المتحدة</li>
+    <li><strong>البريد الإلكتروني:</strong> <a href="mailto:Magdi@eurogulf.ae">Magdi@eurogulf.ae</a></li>
+    <li><strong>الهاتف:</strong> <span dir="ltr">+971 50 644 7911</span></li>
+  </ul>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="privacy.html">سياسة الخصوصية</a>
+      <a href="terms.html">الشروط والأحكام</a>
+      <a href="cookies.html">سياسة الكوكيز</a>
+      <a href="disclaimer.html">إخلاء المسؤولية</a>
+    </div>
+    <p class="footer-copy">© 2024 يورو جلف لفحص وتسجيل المركبات ش.ذ.م.م — جميع الحقوق محفوظة | <a href="https://udea.online">udea.online</a></p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>{document.getElementById('navLinks').classList.toggle('open')});
+</script>
+</body>
+</html>

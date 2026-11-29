@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سياسة الخصوصية — يورو جلف</title>
+<meta name="description" content="سياسة الخصوصية لموقع يورو جلف لفحص وتسجيل المركبات udea.online">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#0a1628;--accent:#c8a455;--accent-light:#e8d5a0;--white:#ffffff;--gray-50:#f8f9fa;--gray-100:#e9ecef;--gray-600:#6c757d;--gray-800:#343a40;--radius:12px;--shadow:0 4px 24px rgba(0,0,0,.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Cairo',sans-serif;color:var(--gray-800);background:var(--white);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+
+.nav{position:fixed;top:0;right:0;left:0;z-index:100;padding:16px 0;background:rgba(10,22,40,.97);box-shadow:var(--shadow)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;color:var(--white);font-weight:700;font-size:1.1rem}
+.logo-icon{width:44px;height:44px;background:var(--accent);border-radius:10px;display:flex;align-items:center;justify-content:center}
+.logo-icon svg{width:26px;height:26px;fill:var(--primary)}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{color:rgba(255,255,255,.85);font-size:.95rem;font-weight:600;transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
+.lang-btn{background:var(--accent);color:var(--primary);padding:8px 20px;border-radius:8px;font-weight:700;font-size:.9rem;transition:background .2s}
+.lang-btn:hover{background:var(--accent-light)}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer}
+.menu-toggle span{display:block;width:26px;height:3px;background:var(--white);margin:5px 0;border-radius:2px}
+
+.legal-page{max-width:800px;margin:0 auto;padding:120px 24px 80px}
+.legal-page h1{font-size:2rem;font-weight:900;color:var(--primary);margin-bottom:8px}
+.legal-page .last-updated{color:var(--gray-600);font-size:.9rem;margin-bottom:40px}
+.legal-page h2{font-size:1.3rem;font-weight:700;color:var(--primary);margin-top:36px;margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid var(--accent)}
+.legal-page p{font-size:1rem;line-height:2;color:var(--gray-800);margin-bottom:16px}
+.legal-page ul{padding-right:24px;margin-bottom:16px}
+.legal-page ul li{font-size:1rem;line-height:2;color:var(--gray-800);margin-bottom:6px}
+.legal-page a{color:var(--accent);font-weight:600}
+.legal-page a:hover{text-decoration:underline}
+
+.footer{background:var(--primary);color:rgba(255,255,255,.7);padding:40px 0}
+.footer-inner{max-width:1200px;margin:0 auto;padding:0 24px;text-align:center}
+.footer-inner p{font-size:.85rem;line-height:1.8;margin-bottom:8px}
+.footer-inner a{color:var(--accent)}
+.footer-links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:16px}
+.footer-links a{color:rgba(255,255,255,.6);font-size:.85rem;transition:color .2s}
+.footer-links a:hover{color:var(--accent)}
+.footer-copy{font-size:.8rem;color:rgba(255,255,255,.4)}
+
+@media(max-width:640px){
+  .nav-links{display:none;position:absolute;top:100%;right:0;left:0;background:rgba(10,22,40,.98);flex-direction:column;padding:20px;gap:16px}
+  .nav-links.open{display:flex}
+  .menu-toggle{display:block}
+  .legal-page h1{font-size:1.5rem}
+  .legal-page h2{font-size:1.1rem}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+      </div>
+      يورو جلف
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#services">خدماتنا</a>
+      <a href="index.html#contact">تواصل معنا</a>
+      <a href="privacy-en.html" class="lang-btn">English</a>
+    </div>
+    <button class="menu-toggle" id="menuBtn" aria-label="القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main class="legal-page">
+  <h1>سياسة الخصوصية</h1>
+  <p class="last-updated">آخر تحديث: نوفمبر 2026</p>
+
+  <p>تلتزم شركة يورو جلف لفحص وتسجيل المركبات ش.ذ.م.م ("الشركة"، "نحن") بحماية خصوصية زوار موقعها الإلكتروني <a href="https://udea.online">udea.online</a> ("الموقع"). توضح هذه السياسة كيفية جمع بياناتكم الشخصية واستخدامها وحمايتها ومشاركتها.</p>
+
+  <h2>1. البيانات التي نجمعها</h2>
+  <p>قد نجمع الأنواع التالية من البيانات عند استخدامكم للموقع:</p>
+  <ul>
+    <li><strong>بيانات التعريف الشخصية:</strong> الاسم الكامل، رقم الهاتف، عنوان البريد الإلكتروني، وذلك عند تعبئة نماذج التواصل أو حجز المواعيد.</li>
+    <li><strong>بيانات المركبة:</strong> رقم اللوحة، نوع المركبة، سنة الصنع، رقم الهيكل (VIN)، وذلك لأغراض تقديم خدمات الفحص والتسجيل.</li>
+    <li><strong>بيانات التصفح:</strong> عنوان IP، نوع المتصفح، نظام التشغيل، الصفحات التي تمت زيارتها، ومدة الزيارة.</li>
+    <li><strong>ملفات تعريف الارتباط:</strong> بيانات تقنية يتم جمعها تلقائياً لتحسين تجربة الاستخدام (راجع <a href="cookies.html">سياسة ملفات تعريف الارتباط</a>).</li>
+  </ul>
+
+  <h2>2. كيفية استخدام البيانات</h2>
+  <p>نستخدم البيانات المجمعة للأغراض التالية:</p>
+  <ul>
+    <li>تقديم خدمات الفحص الفني وتسجيل المركبات المطلوبة.</li>
+    <li>التواصل معكم بشأن مواعيدكم واستفساراتكم.</li>
+    <li>تحسين جودة خدماتنا وتجربة المستخدم على الموقع.</li>
+    <li>الامتثال للمتطلبات القانونية والتنظيمية في دولة الإمارات العربية المتحدة.</li>
+    <li>إرسال إشعارات بشأن تجديد التسجيل أو مواعيد الفحص (بموافقتكم المسبقة).</li>
+  </ul>
+
+  <h2>3. مشاركة البيانات مع أطراف ثالثة</h2>
+  <p>لا نبيع أو نؤجر بياناتكم الشخصية لأي طرف ثالث. قد نشارك بياناتكم في الحالات التالية فقط:</p>
+  <ul>
+    <li><strong>الجهات الحكومية:</strong> هيئة الطرق والمواصلات (RTA)، شرطة دبي، ودائرة الاقتصاد والسياحة، وذلك للامتثال للمتطلبات التنظيمية.</li>
+    <li><strong>مزودو الخدمات:</strong> شركات التأمين والجهات المعنية بإتمام إجراءات التسجيل، وذلك بالقدر الضروري لتقديم الخدمة.</li>
+    <li><strong>الالتزام القانوني:</strong> عند صدور أمر قضائي أو طلب رسمي من جهة مختصة.</li>
+  </ul>
+
+  <h2>4. حماية البيانات</h2>
+  <p>نطبق إجراءات أمنية تقنية وتنظيمية مناسبة لحماية بياناتكم الشخصية من الوصول غير المصرح به أو التعديل أو الإفصاح أو الإتلاف. تشمل هذه الإجراءات التشفير وجدران الحماية والوصول المحدود للموظفين المصرح لهم فقط.</p>
+
+  <h2>5. الاحتفاظ بالبيانات</h2>
+  <p>نحتفظ ببياناتكم الشخصية للمدة اللازمة لتحقيق الأغراض المذكورة في هذه السياسة، أو للمدة المطلوبة بموجب القوانين واللوائح المعمول بها في دولة الإمارات العربية المتحدة. بعد انتهاء فترة الاحتفاظ، يتم حذف البيانات أو إخفاء هويتها بشكل آمن.</p>
+
+  <h2>6. حقوقكم</h2>
+  <p>وفقاً لقوانين حماية البيانات في دولة الإمارات العربية المتحدة، يحق لكم:</p>
+  <ul>
+    <li>الوصول إلى بياناتكم الشخصية المخزنة لدينا والحصول على نسخة منها.</li>
+    <li>طلب تصحيح أي بيانات غير دقيقة أو غير مكتملة.</li>
+    <li>طلب حذف بياناتكم الشخصية (ما لم يكن الاحتفاظ بها مطلوباً قانوناً).</li>
+    <li>الاعتراض على معالجة بياناتكم لأغراض التسويق المباشر.</li>
+    <li>سحب موافقتكم على معالجة البيانات في أي وقت.</li>
+  </ul>
+
+  <h2>7. بيانات القاصرين</h2>
+  <p>لا نجمع عن قصد بيانات شخصية من أشخاص تقل أعمارهم عن 18 عاماً. إذا علمنا بجمع بيانات قاصر دون موافقة ولي أمره، سنقوم بحذفها فوراً.</p>
+
+  <h2>8. الروابط الخارجية</h2>
+  <p>قد يحتوي الموقع على روابط لمواقع إلكترونية خارجية. لسنا مسؤولين عن ممارسات الخصوصية أو محتوى تلك المواقع، وننصحكم بمراجعة سياسات الخصوصية الخاصة بها قبل تقديم أي بيانات.</p>
+
+  <h2>9. التعديلات على هذه السياسة</h2>
+  <p>نحتفظ بالحق في تعديل هذه السياسة في أي وقت. سيتم نشر أي تعديلات على هذه الصفحة مع تحديث تاريخ "آخر تحديث". ننصحكم بمراجعة هذه السياسة بشكل دوري.</p>
+
+  <h2>10. القانون الحاكم</h2>
+  <p>تخضع هذه السياسة لقوانين دولة الإمارات العربية المتحدة وإمارة دبي، بما في ذلك المرسوم بقانون اتحادي رقم (45) لسنة 2021 بشأن حماية البيانات الشخصية ولوائحه التنفيذية.</p>
+
+  <h2>11. التواصل معنا</h2>
+  <p>لأي استفسارات بشأن هذه السياسة أو لممارسة حقوقكم، يرجى التواصل معنا:</p>
+  <ul>
+    <li><strong>الشركة:</strong> يورو جلف لفحص وتسجيل المركبات ش.ذ.م.م</li>
+    <li><strong>العنوان:</strong> القوز الثالثة، بردبي، دبي، الإمارات العربية المتحدة</li>
+    <li><strong>البريد الإلكتروني:</strong> <a href="mailto:Magdi@eurogulf.ae">Magdi@eurogulf.ae</a></li>
+    <li><strong>الهاتف:</strong> <span dir="ltr">+971 50 644 7911</span></li>
+  </ul>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="privacy.html">سياسة الخصوصية</a>
+      <a href="terms.html">الشروط والأحكام</a>
+      <a href="cookies.html">سياسة الكوكيز</a>
+      <a href="disclaimer.html">إخلاء المسؤولية</a>
+    </div>
+    <p class="footer-copy">© 2024 يورو جلف لفحص وتسجيل المركبات ش.ذ.م.م — جميع الحقوق محفوظة | <a href="https://udea.online">udea.online</a></p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>{document.getElementById('navLinks').classList.toggle('open')});
+</script>
+</body>
+</html>
